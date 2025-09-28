@@ -1,0 +1,81 @@
+/* รีเซ็ตและพื้นหลัง */
+body {
+    font-family: Arial, sans-serif;
+    background: #fff;  /* พื้นหลังขาว */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* กล่องฟอร์ม */
+.container {
+    width: 100%;
+    max-width: 360px;
+}
+
+.register-box {
+    background: #fff;  /* กล่องขาวเหมือนพื้นหลัง */
+    padding: 35px 25px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1); /* ให้เด่นขึ้น */
+}
+
+.register-box h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* ช่อง input */
+.register-box input[type="text"],
+.register-box input[type="email"],
+.register-box input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+    background: #f2f2f2;
+    outline: none;
+    font-size: 14px;
+}
+
+/* ปุ่มยืนยัน */
+.register-btn {
+    width: 100%;
+    background: #1da1f2;
+    border: none;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background: #0d8ae5;
+}
+
+/* ปุ่มยกเลิก */
+.cancel-btn {
+    width: 100%;
+    background: transparent;
+    border: none;
+    padding: 12px;
+    margin-top: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    transition: 0.2s;
+}
+
+.cancel-btn:hover {
+    text-decoration: underline;
+}
